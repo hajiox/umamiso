@@ -62,7 +62,7 @@ export default function RootLayout({
       <body className={`${notoSansJP.className} antialiased`}>
         {children}
         <Analytics />
-      </body>
+      <script src="/official-shop.js" defer /></body>
     </html>
   )
 }

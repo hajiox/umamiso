@@ -519,7 +519,30 @@ export default function UmamisoLP() {
       {/* ご購入はこちらセクション */}
       <section id="purchase" className="py-16 bg-stone-50">
         <div className="container mx-auto px-4">
-          <h2 className="text-2xl md:text-3xl font-bold text-center mb-12 text-stone-800">ご購入はこちらから</h2>
+          <h2 className="text-2xl md:text-3xl font-bold text-center mb-6 text-stone-800">ご購入はこちらから</h2>
+          <div className="mx-auto mb-8 grid max-w-3xl gap-3 sm:grid-cols-2">
+            <a
+              href="https://www.aizubrandhall.com/view/item/000000000065"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-shop-position="purchase"
+              className="flex flex-col items-center gap-1 rounded-xl bg-[#00634c] px-4 py-4 text-center text-white shadow-sm transition-colors hover:bg-[#004d3b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00634c]"
+            >
+              <span className="text-lg font-bold">公式オンラインショップ <span aria-hidden="true">↗</span></span>
+              <span className="text-sm">ウマミソ 120g（単品・送料別）</span>
+            </a>
+            <a
+              href="https://www.aizubrandhall.com/view/item/000000000064"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-shop-position="purchase"
+              className="flex flex-col items-center gap-1 rounded-xl bg-[#00634c] px-4 py-4 text-center text-white shadow-sm transition-colors hover:bg-[#004d3b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#00634c]"
+            >
+              <span className="text-lg font-bold">公式オンラインショップ <span aria-hidden="true">↗</span></span>
+              <span className="text-sm">ウマラー 110g（単品・送料別）</span>
+            </a>
+          </div>
+          <h3 className="mb-4 text-center font-bold text-stone-800">2個セットはこちら</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {/* Yahoo!ショッピング */}
             <div className="bg-[#ffecec] p-6 rounded-xl">
