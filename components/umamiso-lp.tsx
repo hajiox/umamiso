@@ -77,7 +77,7 @@ export default function UmamisoLP() {
       description: "先ずはお試しに",
       price: "1,780円（送料無料）",
       image: "/images/aizubrandhall-4571318633588-i-20231023134652.jpeg",
-      badge: null,
+      badge: null as string | null,
     },
     {
       id: "umara-set",
